@@ -8,11 +8,11 @@ Automation doesn't fix messy data. It scales it. If product names, codes or file
 
 ## Why I built this
 
-I work on product and creative data for a global consumer brand. Three times this year, a "just automate it" request turned out to be a data problem first:
+I work on product and creative data for a global consumer brand. More than once, a "just automate it" request turned out to be a data problem first:
 
-- A launch platform showed wrong or missing product data. I traced it to **6 defects across 4 connected systems**: 4 fixed at the source, 2 sent to decision-makers.
-- **116 products** were flagged as "broken by the API." They were actually two different problems (data missing at the source vs. data not syncing), each with a different owner.
-- Before automating image uploads, I checked the files and found **about 1 in 5 didn't follow the naming rule.** Automating them would have scaled the errors, so the team agreed to fix record creation first.
+- A launch platform showed wrong or missing product data. I traced the defects across several connected systems, got most fixed at the source, and escalated the rest to the right decision-makers.
+- A large batch of products was flagged as "broken by the API." It was actually two different problems (data missing at the source vs. data not syncing), each with a different owner.
+- Before automating image uploads, I checked the files and found a significant share didn't follow the naming rule. Automating them would have scaled the errors, so the team agreed to fix record creation first.
 
 ## The checklist (before anything gets automated)
 
